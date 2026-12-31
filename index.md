@@ -4,9 +4,9 @@ title: Simple Book Reader - Privacy Policy
 
 # 개인정보처리방침 (Privacy Policy)
 
-시행일 (Effective date): 2026-12-16
+시행일 (Effective date): 2027-01-01
 
-문의 (Contact): <https://github.com/sbkong/simple-book-reader/issues>
+문의 (Contact): <https://github.com/sbkong/simple-book-reader-privacy/issues>
 
 ## 한국어
 
